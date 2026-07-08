@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amin Khalifa — Football CV</title>
+  <meta name="description" content="CV of Amin Khalifa — 19, Midfielder, Eritrea. Modern UI with 3D stadium video background." />
+  <link rel="preconnect" href="https://fonts.gstatic.co" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<img src="WhatsApp Image 2025-10-23 at 17.26.38.jpeg" alt="">
+<body>
+  <!-- 3D stadium style video -->
+  <video class="bg-video" id="bgVideo" src="https://videos.pexels.com/video-files/8912064/8912064-hd_1280_720_30fps.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <article class="card" role="main" aria-labelledby="cvTitle">
+      <aside class="left" aria-label="Profile summary">
+        <div style="display:flex;gap:14px;align-items:center;">
+          <div class="portrait" aria-hidden="true">
+            <div class="initials">AK</div>
+          </div>
+          <div style="flex:1">
+            <div class="title">
+              <div>
+                <h1 id="cvTitle" class="name">Amin Khalifa</h1>
+                <div class="sub">19 • Midfielder • Eritrea <span aria-hidden="true">🇪🇷</span></div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+                <div class="badge">Football CV</div>
+                <div style="font-size:12px;color:rgba(255,255,255,0.65)">UI/UX • HTML • CSS • JavaScript</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="meta-list" aria-hidden="false">
+          <li><span>Name</span><span>Amin Khalifa</span></li>
+          <li><span>Age</span><span>19</span></li>
+          <li><span>Nationality</span><span>Eritrea</span></li>
+          <li><span>Position</span><span>Midfielder</span></li>
+        </ul>
+
+        <div style="margin-top:auto;display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;gap:10px;align-items:center">
+            <button class="btn" id="downloadBtn" title="Download or Print CV">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M12 15V3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              Download PDF
+            </button>
+            <button class="btn secondary" id="toggleVideo" title="Pause or play background video">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 3v18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M19 3v18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              Pause
+            </button>
+          </div>
+
+          <div style="display:flex;gap:8px;">
+            <button class="btn secondary" id="copyEmail">Copy Email</button>
+            <button class="btn secondary" id="copyPhone">Copy Phone</button>
+          </div>
+        </div>
+      </aside>
+
+      <section class="right" aria-label="CV content">
+        <div class="section" aria-labelledby="aboutTitle">
+          <h3 id="aboutTitle">About</h3>
+          <p class="lead">
+            Enthusiastic and technically gifted young midfielder with strong ball control, vision, and tactical awareness. 
+            Looking for trials and opportunities to join clubs where I can develop, contribute, and grow as a professional player.
+          </p>
+        </div>
+
+        <div class="section" aria-labelledby="skillsTitle">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <h3 id="skillsTitle">Key Skills</h3>
+            <div style="font-size:13px;">Midfielder • Central / Attacking</div>
+          </div>
+          <div class="chips">
+            <div class="chip">Ball Control</div>
+            <div class="chip">Vision</div>
+            <div class="chip">Passing</div>
+            <div class="chip">Stamina</div>
+            <div class="chip">Tactical Awareness</div>
+            <div class="chip">Work Rate</div>
+          </div>
+        </div>
+
+        <div class="section" aria-labelledby="statsTitle">
+          <h3 id="statsTitle">Performance Stats</h3>
+          <div class="stats">
+            <div class="stat"><div class="num">82</div><div class="label">Passing</div></div>
+            <div class="stat"><div class="num">75</div><div class="label">Dribbling</div></div>
+            <div class="stat"><div class="num">59</div><div class="label">Stamina</div></div>
+            <div class="stat"><div class="num">80</div><div class="label">Tackling</div></div>
+          </div>
+        </div>
+
+        <div class="section" aria-labelledby="contactTitle">
+          <h3 id="contactTitle">Contact & Availability</h3>
+          <p>Available for club trials, short-term contracts and showcases. Fluent in Tigrinya,English and arabic. Based in Eritrea—willing to travel for trials.</p>
+          <div style="display:flex;gap:12px;margin-top:12px;align-items:center">
+            <div style="display:flex;flex-direction:column">
+              <small>Email</small>
+              <span>aminkhalif916a@gmail.com</span>
+            </div>
+            <div style="display:flex;flex-direction:column">
+              <small>Phone</small>
+              <span>+20 1065933682</span>
+            </div>
+          </div>
+        </div>
+
+        <footer style="text-align:center;font-size:13px;">
+          Tip: Use "Download PDF" to print or save a clean copy.
+        </footer>
+      </section>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
